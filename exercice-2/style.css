@@ -1,0 +1,21 @@
+#spécial{
+    color: green;
+    text-decoration: underline;
+}
+
+.important{
+    font-weight : bold;
+    color: red;
+}
+ 
+p{
+    color: blue;
+}
+.bloc{
+    background-color: gainsboro ;
+
+}
+
+.classe {
+
+}
